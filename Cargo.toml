@@ -1,0 +1,10 @@
+[package]
+name = "gittui"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+git2 = "0.20.2"
+ratatui = "0.29.0"
+color-eyre = "0.6.3"
+crossterm = "0.28.1"
